@@ -1,0 +1,15 @@
+package com.example.agrilink.navigation
+
+const val ROUTE_LOGIN = "login"
+const val ROUTE_SIGNUP = "signup"
+const val ROUTE_BUYER_DASHBOARD = "buyersdashboard"
+const val ROUTE_FARMER_DASHBOARD = "farmersdashboard"
+const val ROUTE_FARMERS_LIST = "farmerslist"
+const val ROUTE_MY_ORDERS = "myorders"
+const val ROUTE_PLACE_ORDER = "placeorder"
+const val ROUTE_PROFILE = "profile"
+const val ROUTE_AI_ASSISTANT = "aiassistant"
+const val ROUTE_POST_PRODUCT = "postproduct"
+const val ROUTE_PRODUCT_LIST = "productlist"
+const val ROUTE_VIEW_ORDER = "vieworder"
+const val ROUTE_SPLASH = "splash"
